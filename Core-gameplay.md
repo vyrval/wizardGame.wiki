@@ -9,6 +9,7 @@ A spell is composed of multiple runes:
 # What is a rune
 A rune is drawn on a circle with 9 dots (labeled from 1 to 9). The drawing must be done following a specific order.
 1-9-5 is not the same as 5-9-1.  
+![empty runic circle](https://raw.githubusercontent.com/vyrval/wizardGame/master/images/Circle-empty.png)
 
 ## Effect rune
 Add some effects to your spell.  
