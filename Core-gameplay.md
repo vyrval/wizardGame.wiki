@@ -1,4 +1,4 @@
-It is a 2D casting spells game.
+It is a 2D casting spells game. Enemies are coming from both side.  
 
 To cast spells you draw runes. Runes are predefined (you cannot invent new runes within the game).  
 A spell is composed of multiple runes:
